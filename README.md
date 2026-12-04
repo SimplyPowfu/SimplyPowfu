@@ -75,7 +75,7 @@ Currently studying at <strong>42 coding school in Florence</strong>.
 ---
 
 - 🔭 I’m currently working on a translator for the **LIS (Italian Sign Language)**
-- 🌱 I’m currently learning and improving my skill of **C and C++**
+- 🌱 I’m currently learning and improving my skill of **C# and .NET**
 - 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/enrico-carbonaro-875239338)
 - 😄 Pronouns: he/him
 
